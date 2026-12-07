@@ -211,9 +211,9 @@ The enclosure incorporates sensor mounting provisions, cable routing, and access
 
 | Metric | Estimated Value |
 | --- | ---: |
-| Prototype hardware cost | ~$190 |
-| Small-batch manufacturing cost (200 units) | ~$150 per unit |
-| Proposed retail price | $250 |
+| Prototype hardware cost | ~$260|
+| Bulk Production Cost | ~$40 per unit |
+| Proposed retail price | $100 |
 
 These figures are preliminary planning estimates rather than confirmed manufacturing quotations.
 
@@ -262,6 +262,7 @@ A future design using a custom PCB and integrated sensing hardware could further
 3. [Scikit-learn – Random Forest Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
 4. [Bosch Sensortec – BME280 Datasheet](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf)
 5. [Analog Devices – DS18B20 Documentation](https://www.analog.com/en/products/ds18b20.html)
+6. [Project Repository](https://github.com/JasonGabel23/AnyAppliance)
 
 ---
 
